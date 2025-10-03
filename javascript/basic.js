@@ -1,1 +1,2 @@
-console.log("kratika")
+accountId = 144553
+accountEmail
